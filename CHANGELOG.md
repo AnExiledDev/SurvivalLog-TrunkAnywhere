@@ -2,8 +2,9 @@
 
 ## 0.4.8
 
+- **Warning:** needs Exiled's Toolkit 0.19.0 or newer. Update the Toolkit first.
 - Small speed up: the trunk button is only updated when it needs to change.
-- Made for Survival Log 1.1.21671.
+- Made for Survival Log 1.2.24402.
 
 ## 0.4.7
 
