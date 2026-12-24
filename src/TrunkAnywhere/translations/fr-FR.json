@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "language": "fr-FR",
+  "name": "Français",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "TrunkAnywhere.Texts.TakeAllLabel": {
+      "en": "Take All to Trunk",
+      "zh": "全部放进后备箱",
+      "text": "Tout mettre au coffre"
+    },
+    "TrunkAnywhere.Texts.Blocked": {
+      "en": "Pay for it first: unpaid items can't be moved into the trunk.",
+      "zh": "请先付款：未付款的物品不能移进后备箱。",
+      "text": "Payez d'abord : les objets non payés ne peuvent pas aller dans le coffre."
+    },
+    "TrunkAnywhere.about.Name": {
+      "en": "Trunk Anywhere",
+      "zh": "随处后备箱",
+      "text": "Trunk Anywhere"
+    },
+    "TrunkAnywhere.about.Description": {
+      "en": "Press F6 to open your vehicle's trunk from anywhere before the disaster. Buy straight into the trunk at the shop.",
+      "zh": "在灾难来临前按 F6，在任何地方打开车辆的后备箱。在商店可以直接买进后备箱。",
+      "text": "Avant la catastrophe, appuyez sur F6 pour ouvrir le coffre de votre véhicule où que vous soyez. À la boutique, achetez directement dans le coffre."
+    },
+    "TrunkAnywhere.config.Controls.TrunkKey": {
+      "en": "The key that opens the backpack and trunk view from anywhere before the disaster, once you own a vehicle. It does nothing while a storage, a shop or any other window is open, or while you type. Set it to None to turn the key off.",
+      "zh": "在灾难来临前、拥有车辆后，在任何地方打开背包和后备箱界面的按键。打开储物、商店或其他窗口时，或正在输入文字时不起作用。设为 None 可关闭此按键。",
+      "text": "La touche qui ouvre le sac et le coffre où que vous soyez avant la catastrophe, dès que vous avez un véhicule. Elle ne fait rien quand un rangement, une boutique ou une autre fenêtre est ouverte, ni pendant que vous tapez du texte. Choisissez None pour désactiver la touche."
+    },
+    "TrunkAnywhere.config.Looting.TakeAllToTrunk": {
+      "en": "Shows the Take All to Trunk button under Take by Type when you loot a container and your trunk is one of the tabs. Off hides the button. Default: on.",
+      "zh": "搜刮容器时，如果后备箱是其中一个标签页，在「分类取出」下方显示「全部放进后备箱」按钮。关闭后不显示这个按钮。默认开启。",
+      "text": "Affiche le bouton « Tout mettre au coffre » sous « Prendre par type » quand vous fouillez un conteneur et que votre coffre fait partie des onglets. Désactivé, le bouton est masqué. Par défaut : activé."
+    }
+  }
+}

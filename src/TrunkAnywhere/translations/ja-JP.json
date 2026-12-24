@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "language": "ja-JP",
+  "name": "日本語",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "TrunkAnywhere.Texts.TakeAllLabel": {
+      "en": "Take All to Trunk",
+      "zh": "全部放进后备箱",
+      "text": "すべてトランクへ"
+    },
+    "TrunkAnywhere.Texts.Blocked": {
+      "en": "Pay for it first: unpaid items can't be moved into the trunk.",
+      "zh": "请先付款：未付款的物品不能移进后备箱。",
+      "text": "先に支払いをしてください。未払いのアイテムはトランクに移せません。"
+    },
+    "TrunkAnywhere.about.Name": {
+      "en": "Trunk Anywhere",
+      "zh": "随处后备箱",
+      "text": "Trunk Anywhere"
+    },
+    "TrunkAnywhere.about.Description": {
+      "en": "Press F6 to open your vehicle's trunk from anywhere before the disaster. Buy straight into the trunk at the shop.",
+      "zh": "在灾难来临前按 F6，在任何地方打开车辆的后备箱。在商店可以直接买进后备箱。",
+      "text": "災害前は、F6を押すとどこからでも車両のトランクを開けます。ショップで買ったものを直接トランクに入れることもできます。"
+    },
+    "TrunkAnywhere.config.Controls.TrunkKey": {
+      "en": "The key that opens the backpack and trunk view from anywhere before the disaster, once you own a vehicle. It does nothing while a storage, a shop or any other window is open, or while you type. Set it to None to turn the key off.",
+      "zh": "在灾难来临前、拥有车辆后，在任何地方打开背包和后备箱界面的按键。打开储物、商店或其他窗口时，或正在输入文字时不起作用。设为 None 可关闭此按键。",
+      "text": "災害前に車両を持っていれば、どこからでもバッグとトランクの画面を開けるキーです。収納やショップなど、ほかのウィンドウが開いているときや、文字の入力中は反応しません。Noneにするとこのキーは無効になります。"
+    },
+    "TrunkAnywhere.config.Looting.TakeAllToTrunk": {
+      "en": "Shows the Take All to Trunk button under Take by Type when you loot a container and your trunk is one of the tabs. Off hides the button. Default: on.",
+      "zh": "搜刮容器时，如果后备箱是其中一个标签页，在「分类取出」下方显示「全部放进后备箱」按钮。关闭后不显示这个按钮。默认开启。",
+      "text": "入れ物をあさるとき、タブにトランクがあれば、「種類別に取る」の下に「すべてトランクへ」ボタンを表示します。オフにするとボタンを隠します。デフォルト：オン。"
+    }
+  }
+}

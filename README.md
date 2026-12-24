@@ -39,7 +39,7 @@ The key can be changed or turned off in the config.
 
 ## Requirements
 
-- Survival Log 1.2.24402. It's built and tested on this version, and a game update can break it until the mod is updated.
+- Survival Log 1.2.24806. It's built and tested on this version, and a game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.19.0 or newer. Trunk Anywhere does not load without it. It applies settings changed on the Mod Manager's Mods screen without restarting the game.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
@@ -60,11 +60,11 @@ Delete `TrunkAnywhere.dll` from the `BepInEx\plugins` folder. For a clean slate,
 
 Settings live in `BepInEx\config\com.dev.survivallog.trunkanywhere.cfg`, created the first time the game starts with the mod. Change them in game on the Mod Manager's Mods screen, where they take effect at once, or edit the file while the game is closed. Each setting in the cfg file is explained in English and Simplified Chinese. See [CONFIG.md](CONFIG.md) for every setting.
 
-The Take All to Trunk button and the unpaid-item message follow the game's language: English or Simplified Chinese.
+The Take All to Trunk button and the unpaid-item message follow the game's language: English, Chinese, Korean, Japanese, Russian or French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
 
 ## Troubleshooting
 
-Tested on Survival Log 1.1.21671 with BepInEx `6.0.0-be.788`.
+Tested on Survival Log 1.2.24806 with BepInEx `6.0.0-be.788`.
 
 Check `BepInEx\LogOutput.log` for `===== Trunk Anywhere 0.4.8 started`, followed by `trunk key F6`. `BepInEx\trunk-anywhere.log` has the same lines, plus one line for every press of the key saying what happened and why, and it's kept between restarts. If the key seems to do nothing, that file says which of the reasons above stopped it.
 
