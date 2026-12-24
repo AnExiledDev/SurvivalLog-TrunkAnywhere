@@ -66,7 +66,7 @@ The Take All to Trunk button and the unpaid-item message follow the game's langu
 
 Tested on Survival Log 1.2.24806 with BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for `===== Trunk Anywhere 0.4.8 started`, followed by `trunk key F6`. `BepInEx\trunk-anywhere.log` has the same lines, plus one line for every press of the key saying what happened and why, and it's kept between restarts. If the key seems to do nothing, that file says which of the reasons above stopped it.
+Check `BepInEx\LogOutput.log` for `===== Trunk Anywhere 0.4.9 started`, followed by `trunk key F6`. `BepInEx\trunk-anywhere.log` has the same lines, plus one line for every press of the key saying what happened and why, and it's kept between restarts. If the key seems to do nothing, that file says which of the reasons above stopped it.
 
 ## Feedback and bug reports
 
