@@ -60,13 +60,13 @@ Delete `TrunkAnywhere.dll` from the `BepInEx\plugins` folder. For a clean slate,
 
 Settings live in `BepInEx\config\com.dev.survivallog.trunkanywhere.cfg`, created the first time the game starts with the mod. Change them in game on the Mod Manager's Mods screen, where they take effect at once, or edit the file while the game is closed. Each setting in the cfg file is explained in English and Simplified Chinese. See [CONFIG.md](CONFIG.md) for every setting.
 
-The Take All to Trunk button and the unpaid-item message follow the game's language: English, Chinese, Korean, Japanese, Russian or French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
+The Take All to Trunk button and the unpaid-item message follow the game's language: English, Chinese, Korean, Japanese, Russian, French or Spanish. Korean, Japanese, Russian, French and Spanish are machine translations and need Exiled's Toolkit 0.47.0 or later (0.53.1 for Spanish). The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
 
 ## Troubleshooting
 
 Tested on Survival Log 1.2.24806 with BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for `===== Trunk Anywhere 0.4.9 started`, followed by `trunk key F6`. `BepInEx\trunk-anywhere.log` has the same lines, plus one line for every press of the key saying what happened and why, and it's kept between restarts. If the key seems to do nothing, that file says which of the reasons above stopped it.
+Check `BepInEx\LogOutput.log` for `===== Trunk Anywhere 0.4.10 started`, followed by `trunk key F6`. `BepInEx\trunk-anywhere.log` has the same lines, plus one line for every press of the key saying what happened and why, and it's kept between restarts. If the key seems to do nothing, that file says which of the reasons above stopped it.
 
 ## Feedback and bug reports
 
